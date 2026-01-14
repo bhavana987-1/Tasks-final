@@ -1,11 +1,11 @@
 
-````md
+```md
 # Legacy Ledger Refactoring Notes
 
 ## Steps to Run
 
 1. **Activate the virtual environment**
-   ```bash
+   ```powershell
    .\.venv\Scripts\Activate.ps1
 ```
 
