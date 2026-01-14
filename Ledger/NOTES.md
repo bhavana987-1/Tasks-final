@@ -9,28 +9,25 @@
 
 2. **Install dependencies**
 
-   ```bash
+   ```poweshell
    pip install -r requirements.txt
-   ```
+```
 
 3. **Run the application**
 
-   ```bash
+   ```powershell
    python -m uvicorn legacy_ledger:app
-   ```
+ ```
 
 4. **Open API documentation (optional)**
-
-   * Visit: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
-
----
+   Visit: http://127.0.0.1:8000/docs
 
 ## Context
 
 We maintain a legacy internal service (`legacy_ledger.py`) used by support staff to:
 
-* Search for users
-* Process manual credit adjustments
+- Search for users
+- Process manual credit adjustments
 
 ### Issues Identified
 
@@ -210,17 +207,12 @@ if cursor.rowcount == 0:
 
 ### Observations
 
-* API remains responsive under concurrent load
-* Async transactions do not block new requests
-
----
+- API remains responsive under concurrent load
+- Async transactions do not block new requests
 
 ## Conclusion
 
-* Security vulnerabilities resolved (SQL injection hardened)
-* Performance improved via asynchronous background processing
-* Data integrity preserved with atomic transactions
-* API compatibility with legacy service maintained
-
----
-
+- Security vulnerabilities resolved (SQL injection hardened)
+- Performance improved via asynchronous background processing
+- integrity preserved with atomic transactions
+- API compatibility with legacy service maintained
