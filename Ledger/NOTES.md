@@ -5,9 +5,9 @@
 ## Steps to Run
 
 1. **Activate the virtual environment**
-   ```powershell
+   ```bash
    .\.venv\Scripts\Activate.ps1
-````
+```
 
 2. **Install dependencies**
 
